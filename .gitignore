@@ -1,0 +1,32 @@
+# Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+*.opendb
+*.db
+*.ipch
+*.obj
+*.o
+*.exe
+*.dll
+*.pdb
+*.idb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.recipe
+*.iobj
+*.ipdb
+*.enc
+
+# OS files
+.DS_Store
+Thumbs.db
